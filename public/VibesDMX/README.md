@@ -1,26 +1,20 @@
 # VibesDMX – Spurensicherung
 
-Dieses Verzeichnis sichert **Hinweise** zur VibesDMX-Wiederherstellung. Es enthält **keine** Fixture-Datenbank.
+Dieses Verzeichnis hält **Meta-Hinweise**, keine Fixture-Binaries.
 
-## Korrektur (Swen, 29. Nov 2026)
+## Stand (29. Nov 2026)
 
-Die gesuchte Library ist **Swens eigene** Download-DB (Lampen/Fixtures einzeln downloadbar) – **keine** Avolites-/myDMX-Fremdlibrary.
+- Firebase-**Projekt-ID `vibesdmx`** existiert (Firestore `(default)` öffentlich bestätigt).
+- Fixture-/Lampen-Download-DB-**Inhalte** ohne Owner-Login **nicht** lesbar (403).
+- Hosting `vibesdmx.web.app`: Site Not Found; Default-Storage-Buckets: 404.
 
-## Status der Suche
+Details: Project-Store `docs/vibesdmx-own-fixture-db.md`.  
+Console: https://console.firebase.google.com/project/vibesdmx/overview
 
-- GitHub [DJ-Ollerganove/VibesDMX](https://github.com/DJ-Ollerganove/VibesDMX): nur Initial-Commit (`.gitignore`) – kein App-Code, keine Fixture-Files.
-- In VibesBox / Hosting / belegtem Firebase-Projekt `dj-ollerganove`: **keine** eigene Fixture-Download-DB gefunden.
-- `storage.rules` kennt nur Logos/Profile – keine Fixture-Pfade.
-- **Blocker:** Firebase CLI hier nicht eingeloggt → weitere Firebase-Projekte nicht listbar.
-
-Details (Agent Store): `docs/vibesdmx-own-fixture-db.md`.
-
-## Dateien hier
+## Dateien
 
 | Datei | Zweck |
 |-------|--------|
-| `.gitignore` | Spiegel vom leeren VibesDMX-GitHub-Repo |
-| `fixture-library-sources.json` | Suchstatus + Blocker (keine DB-Daten) |
+| `.gitignore` | Spiegel leeres VibesDMX-GitHub-Repo |
+| `fixture-library-sources.json` | Suchstatus / Blocker |
 | `README.md` | Kurzüberblick |
-
-**Nicht** committen: Fixture-Binaries, Massendumps, Secrets.
