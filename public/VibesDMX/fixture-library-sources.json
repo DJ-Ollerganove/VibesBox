@@ -1,0 +1,76 @@
+{
+  "$schema_comment": "Index of known DMX fixture libraries relevant to VibesDMX recovery. Not a fixture database dump.",
+  "generated_at": "2026-11-29T13:31:00Z",
+  "generated_at_europe_berlin": "2026-11-29T14:31:00+01:00",
+  "verdict": {
+    "vibesdmx_owned_fixture_db_found": false,
+    "notes": "No recoverable VibesDMX-owned library in GitHub VibesDMX/VibesBox, Firestore rules/functions for dj-ollerganove, or hosting. Candidates below match the >20k size class Swen remembered, but none are proven linked to VibesDMX."
+  },
+  "candidates_over_20k": [
+    {
+      "id": "avolites-titan",
+      "name": "Avolites Titan Fixture / Personality Library",
+      "approx_count": "20000+",
+      "format": [".d4"],
+      "package": "TitanFixtureLibrary*.exe (~1 GB)",
+      "access": "http://personalities.avolites.com (Downloads → Titan Fixture Library)",
+      "extract_hint": "7z x TitanFixtureLibraryV….exe",
+      "license_note": "Avolites material; check ToS before reuse in custom software",
+      "vibesdmx_link_proven": false
+    },
+    {
+      "id": "adj-mydmx-5",
+      "name": "ADJ myDMX 5 online fixture library",
+      "approx_count": "20000+",
+      "format": ["proprietary (myDMX)"],
+      "access": "https://www.adj.com/products/mydmx-5 (via myDMX 5 software)",
+      "vibesdmx_link_proven": false
+    },
+    {
+      "id": "fixture-lookup",
+      "name": "Fixture LookUp (flight-event)",
+      "approx_count": 26636,
+      "format": ["app-internal", "GDTF export", "PDF", "CSV"],
+      "access": "https://flight-event.com/en/apps/fixture-lookup",
+      "sources_claimed": ["Open Fixture Library", "QLC+", "manufacturer data"],
+      "vibesdmx_link_proven": false
+    }
+  ],
+  "smaller_open_or_common": [
+    {
+      "id": "open-fixture-library",
+      "name": "Open Fixture Library (OFL)",
+      "approx_count": 666,
+      "count_method": "Git tree fixtures/*/*.json on OpenLightingProject/open-fixture-library master at search time",
+      "format": ["JSON", "exports via OFL plugins"],
+      "access": "https://open-fixture-library.org/",
+      "repo": "https://github.com/OpenLightingProject/open-fixture-library",
+      "sample_path": "fixtures/american-dj/mega-tripar-profile-plus.json",
+      "vibesdmx_link_proven": false
+    },
+    {
+      "id": "gdtf-share",
+      "name": "GDTF Share",
+      "approx_count": 7494,
+      "count_as_of": "end of 2025 (GDTF Hub yearly report)",
+      "format": [".gdtf"],
+      "access": "https://www.gdtf.eu/",
+      "vibesdmx_link_proven": false
+    },
+    {
+      "id": "qlcplus",
+      "name": "QLC+ bundled fixture library",
+      "approx_count": "1500-1700",
+      "format": [".qxf"],
+      "access": "https://www.qlcplus.org/",
+      "vibesdmx_link_proven": false
+    }
+  ],
+  "checked_locations_negative": [
+    "github.com/DJ-Ollerganove/VibesDMX (gitignore only)",
+    "github.com/DJ-Ollerganove/VibesBox (no GDTF/OFL/ArtNet/sACN/fixture-lib code)",
+    "Firestore rules/functions for project dj-ollerganove (no fixture/dmx collections)",
+    "Firebase CLI projects:list (not authenticated in agent environment)",
+    "Hosting /VibesDMX/ (SPA fallback to landing page only)"
+  ]
+}
