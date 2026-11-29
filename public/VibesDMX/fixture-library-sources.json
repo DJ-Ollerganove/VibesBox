@@ -1,0 +1,58 @@
+{
+  "$schema_comment": "Status for Swen's OWN VibesDMX fixture download DB in Firebase project vibesdmx. Not a data dump.",
+  "generated_at": "2026-11-29T14:48:00Z",
+  "generated_at_europe_berlin": "2026-11-29T15:48:00+01:00",
+  "correction": {
+    "by": "Swen Steller",
+    "note": "Self-built per-fixture download DB in Firebase project vibesDMX / project id vibesdmx."
+  },
+  "verdict": {
+    "firebase_project_found": true,
+    "project_id": "vibesdmx",
+    "firestore_default_database_exists": true,
+    "fixture_db_contents_readable_without_auth": false,
+    "primary_blocker": "owner_login_required",
+    "notes": "Anonymous Firestore reads return Missing or insufficient permissions (same fingerprint as dj-ollerganove). Default Storage buckets 404. Hosting Site Not Found. Collection names/schema unconfirmed."
+  },
+  "firebase": {
+    "project_id": "vibesdmx",
+    "display_name_claimed": "vibesDMX",
+    "rejected_project_ids": ["vibes-dmx"],
+    "console": {
+      "overview": "https://console.firebase.google.com/project/vibesdmx/overview",
+      "firestore": "https://console.firebase.google.com/project/vibesdmx/firestore",
+      "storage": "https://console.firebase.google.com/project/vibesdmx/storage"
+    },
+    "firestore": {
+      "database": "(default)",
+      "anonymous_collection_probes": "all_403_rules_deny",
+      "probed_names_unconfirmed": [
+        "fixtures",
+        "lamps",
+        "devices",
+        "library",
+        "gdtf",
+        "dmx",
+        "manufacturers",
+        "catalog",
+        "downloads"
+      ]
+    },
+    "storage_default_buckets": {
+      "vibesdmx.appspot.com": "404_not_found",
+      "vibesdmx.firebasestorage.app": "404_not_found"
+    },
+    "hosting": {
+      "vibesdmx.web.app": "404_site_not_found",
+      "vibesdmx.firebaseapp.com": "404_site_not_found"
+    },
+    "cli_authenticated_in_agent": false
+  },
+  "next_steps_for_owner": [
+    "Open https://console.firebase.google.com/project/vibesdmx/firestore",
+    "List top-level collections and export or screenshot sample docs",
+    "Check Storage for any buckets/prefixes",
+    "firebase login && firebase use vibesdmx locally, then re-run agent export"
+  ],
+  "doc": "docs/vibesdmx-own-fixture-db.md (Project Agent Store)"
+}
